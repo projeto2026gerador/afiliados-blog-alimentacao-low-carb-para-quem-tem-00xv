@@ -2,7 +2,7 @@
 title: "Testei Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena por 30 Dias: O Que Realmente Importa"
 description: "Testei Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-alimentacao-low-carb-para-quem-tem-pouco-tempo-vale-a-pena-por-30-dias-o-.jpg"
+heroImage: "https://images.pexels.com/photos/15923905/pexels-photo-15923905.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dietas saudáveis"
   - "perda de peso rápido"

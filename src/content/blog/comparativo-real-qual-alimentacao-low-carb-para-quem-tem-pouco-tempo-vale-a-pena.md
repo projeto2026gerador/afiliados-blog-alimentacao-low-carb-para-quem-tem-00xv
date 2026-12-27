@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-alimentacao-low-carb-para-quem-tem-pouco-tempo-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/34644297/pexels-photo-34644297.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "entrega de refeições"

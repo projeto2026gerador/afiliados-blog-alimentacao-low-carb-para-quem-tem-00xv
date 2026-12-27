@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena para Quem Tem Pressa"
 description: "Manual Descomplicado de Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-vale-a-pe.jpg"
+heroImage: "https://images.pexels.com/photos/23428077/pexels-photo-23428077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação-low-carb"
   - "perda-de-peso-rápida"

@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Nos Últimos Meses [2026]"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-que-mudou-em-alimentacao-low-carb-para-quem-tem-pouco-tempo-vale-a-pena-nos.jpg"
+heroImage: "https://images.pexels.com/photos/16482146/pexels-photo-16482146.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentos baixos em carboidratos"

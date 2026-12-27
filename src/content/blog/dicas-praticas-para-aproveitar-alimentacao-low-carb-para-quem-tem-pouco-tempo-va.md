@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena por Muito Mais Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-praticas-para-aproveitar-alimentacao-low-carb-para-quem-tem-pouco-tempo-va.jpg"
+heroImage: "https://images.pexels.com/photos/7495873/pexels-photo-7495873.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação saudável"
   - "dieta low carb"

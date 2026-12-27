@@ -2,7 +2,7 @@
 title: "Qual Marca de Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Tem Melhor Assistência e Garantia?"
 description: "Descubra as melhores marcas de alimentação low carb para quem tem pouco tempo. Conheça os produtos que oferecem a melhor assistência e garantia."
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-vale-a-pena-tem-mel.jpg"
+heroImage: "https://images.pexels.com/photos/15923905/pexels-photo-15923905.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentos práticos"

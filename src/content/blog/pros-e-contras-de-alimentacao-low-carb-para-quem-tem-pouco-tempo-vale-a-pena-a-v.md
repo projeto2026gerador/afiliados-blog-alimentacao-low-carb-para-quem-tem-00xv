@@ -2,7 +2,7 @@
 title: "Prós e Contras de Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena: A Verdade Sem Enrolação"
 description: "Prós e Contras de Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-vale-a-pena-a-v.jpg"
+heroImage: "https://images.pexels.com/photos/2383008/pexels-photo-2383008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentação saudável"

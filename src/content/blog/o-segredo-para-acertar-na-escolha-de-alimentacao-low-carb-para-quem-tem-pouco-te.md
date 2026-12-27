@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Sem Depender de Vendedor"
 pubDate: "2026-12-27"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-alimentacao-low-carb-para-quem-tem-pouco-te.jpg"
+heroImage: "https://images.pexels.com/photos/5714309/pexels-photo-5714309.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação low carb"
   - "produtos low carb"

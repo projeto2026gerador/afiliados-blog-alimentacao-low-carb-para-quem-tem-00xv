@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Sem Confusão"
 description: "Descubra como escolher as melhores opções de alimentação low carb para pessoas ocupadas. Tire suas dúvidas sobre prós e contras reais com comparação detalhada."
 pubDate: "2026-12-27"
-heroImage: "/images/como-comparar-especificacoes-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-v.jpg"
+heroImage: "https://images.pexels.com/photos/10680710/pexels-photo-10680710.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta-low-carb"
   - "alimentação-saudável"

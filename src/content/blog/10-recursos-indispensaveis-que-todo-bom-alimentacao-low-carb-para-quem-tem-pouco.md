@@ -2,7 +2,7 @@
 title: "10 Recursos Indispensáveis que Todo Bom Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Precisa Ter"
 description: "10 Recursos Indispensáveis que Todo Bom Alimentação Low Carb para Quem Tem Pouco Tempo vale a pena Precisa Ter"
 pubDate: "2026-12-27"
-heroImage: "/images/10-recursos-indispensaveis-que-todo-bom-alimentacao-low-carb-para-quem-tem-pouco.jpg"
+heroImage: "https://images.pexels.com/photos/1305063/pexels-photo-1305063.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentos práticos"

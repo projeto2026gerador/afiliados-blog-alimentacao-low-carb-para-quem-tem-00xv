@@ -2,7 +2,7 @@
 title: "Alternativas a Alimentação Low Carb para Quem Tem Pouco Tempo como escolher: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Alimentação Low Carb para Quem Tem Pouco Tempo como escolher: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-alimentacao-low-carb-para-quem-tem-pouco-tempo-como-escolher-opco.jpg"
+heroImage: "https://images.pexels.com/photos/5842239/pexels-photo-5842239.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "alimentos econômicos"

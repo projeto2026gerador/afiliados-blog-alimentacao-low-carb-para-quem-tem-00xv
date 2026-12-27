@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Alimentação Low Carb para Quem Tem Pouco Tempo como escolher Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Alimentação Low Carb para Quem Tem Pouco Tempo como escolher Respondidas por Especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-alimentacao-low-carb-para-quem-tem-pouco-tempo-como-e.jpg"
+heroImage: "https://images.pexels.com/photos/10714032/pexels-photo-10714032.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta-low-carb"
   - "saude-e-bem-estar"

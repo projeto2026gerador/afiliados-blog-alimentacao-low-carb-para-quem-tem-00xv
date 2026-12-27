@@ -2,7 +2,7 @@
 title: "Como Escolher Alimentação Low Carb para Quem Tem Pouco Tempo como escolher Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Alimentação Low Carb para Quem Tem Pouco Tempo como escolher Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-alimentacao-low-carb-para-quem-tem-pouco-tempo-como-escolher-sem-j.jpg"
+heroImage: "https://images.pexels.com/photos/3814676/pexels-photo-3814676.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "escolher"

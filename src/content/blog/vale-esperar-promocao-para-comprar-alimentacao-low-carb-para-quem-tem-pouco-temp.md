@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Alimentação Low Carb para Quem Tem Pouco Tempo como escolher em 2026?"
 description: "Vale Esperar Promoção para Comprar Alimentação Low Carb para Quem Tem Pouco Tempo como escolher em 2026?"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-esperar-promocao-para-comprar-alimentacao-low-carb-para-quem-tem-pouco-temp.jpg"
+heroImage: "https://images.pexels.com/photos/12960356/pexels-photo-12960356.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "alimentos prontos"

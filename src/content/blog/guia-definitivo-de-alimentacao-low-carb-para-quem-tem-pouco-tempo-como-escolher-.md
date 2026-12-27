@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Alimentação Low Carb para Quem Tem Pouco Tempo como escolher: O Que Ninguém Te Conta Antes da Compra"
 description: "Descubra como aderir à dieta low carb com pouco tempo disponível e faça escolhas informadas sobre produtos alimentícios. Esse guia completo te ajuda a alcançar seus objetivos de saúde sem comprometer sua rotina."
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-como-escolher-.jpg"
+heroImage: "https://images.pexels.com/photos/16482146/pexels-photo-16482146.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "produtos alimentícios prontos"

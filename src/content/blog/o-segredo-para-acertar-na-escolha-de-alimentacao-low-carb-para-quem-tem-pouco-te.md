@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Alimentação Low Carb para Quem Tem Pouco Tempo como escolher Sem Depender de Vendedor"
 description: "Descubra os segredos para escolher alimentos low carb eficientes e práticos quando o tempo é escasso. Saiba como tomar decisões informadas sem depender de vendedores."
 pubDate: "2026-12-27"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-alimentacao-low-carb-para-quem-tem-pouco-te.jpg"
+heroImage: "https://images.pexels.com/photos/8670454/pexels-photo-8670454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentos low carb"

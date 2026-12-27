@@ -2,7 +2,7 @@
 title: "Qual Marca de Alimentação Low Carb para Quem Tem Pouco Tempo como escolher Tem Melhor Assistência e Garantia?"
 description: "Descubra as melhores marcas de alimentos low carb para quem tem pouco tempo e precisa de assistência e garantia. Compare opções premium com economia."
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-como-escolher-tem-m.jpg"
+heroImage: "https://images.pexels.com/photos/13013767/pexels-photo-13013767.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentos-low-carb"
   - "marcas-de-alimentos-saudáveis"

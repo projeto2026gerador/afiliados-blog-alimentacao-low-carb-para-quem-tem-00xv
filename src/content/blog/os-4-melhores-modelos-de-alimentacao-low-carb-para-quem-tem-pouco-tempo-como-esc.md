@@ -2,7 +2,7 @@
 title: "Os 4 Melhores Modelos de Alimentação Low Carb para Quem Tem Pouco Tempo como escolher com Ótimo Custo-Benefício"
 description: "Os 4 Melhores Modelos de Alimentação Low Carb para Quem Tem Pouco Tempo como escolher com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-4-melhores-modelos-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/5714335/pexels-photo-5714335.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta-low-carb"
   - "refeições-convenientes"

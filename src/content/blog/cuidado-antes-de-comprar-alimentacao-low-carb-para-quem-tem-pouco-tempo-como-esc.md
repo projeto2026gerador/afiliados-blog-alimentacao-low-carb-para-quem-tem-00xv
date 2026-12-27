@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Alimentação Low Carb para Quem Tem Pouco Tempo como escolher: 3 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Alimentação Low Carb para Quem Tem Pouco Tempo como escolher: 3 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-alimentacao-low-carb-para-quem-tem-pouco-tempo-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/8422673/pexels-photo-8422673.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação low carb"
   - "opções práticas para quem tem pouco tempo"

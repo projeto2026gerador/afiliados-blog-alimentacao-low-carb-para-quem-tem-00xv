@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Alimentação Low Carb para Quem Tem Pouco Tempo como escolher"
 description: "Erros de Uso que Reduzem a Vida Útil de Alimentação Low Carb para Quem Tem Pouco Tempo como escolher"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-alimentacao-low-carb-para-quem-tem-pouco.jpg"
+heroImage: "https://images.pexels.com/photos/8965126/pexels-photo-8965126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Alimentos Low Carb"
   - "Dieta"

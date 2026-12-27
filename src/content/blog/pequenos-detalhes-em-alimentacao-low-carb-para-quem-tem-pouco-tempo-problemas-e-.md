@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-alimentacao-low-carb-para-quem-tem-pouco-tempo-problemas-e-.jpg"
+heroImage: "https://images.pexels.com/photos/2383008/pexels-photo-2383008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação saudável"
   - "dieta low carb"

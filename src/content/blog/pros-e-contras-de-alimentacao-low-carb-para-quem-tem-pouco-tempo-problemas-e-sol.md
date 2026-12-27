@@ -2,7 +2,7 @@
 title: "Prós e Contras de Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções: A Verdade Sem Enrolação"
 description: "Prós e Contras de Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-problemas-e-sol.jpg"
+heroImage: "https://images.pexels.com/photos/12960356/pexels-photo-12960356.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "dieta rápida"

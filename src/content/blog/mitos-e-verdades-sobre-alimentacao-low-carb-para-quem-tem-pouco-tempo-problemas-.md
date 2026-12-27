@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções que Você Precisa Saber"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-alimentacao-low-carb-para-quem-tem-pouco-tempo-problemas-.jpg"
+heroImage: "https://images.pexels.com/photos/2383008/pexels-photo-2383008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "keto"

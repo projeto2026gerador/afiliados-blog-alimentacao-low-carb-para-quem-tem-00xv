@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções Comum de um Profissional"
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-alimentacao-low-carb-para-quem-tem-pouco-t.jpg"
+heroImage: "https://images.pexels.com/photos/15923905/pexels-photo-15923905.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Dieta Low Carb"
   - "Alimentação Personalizada"

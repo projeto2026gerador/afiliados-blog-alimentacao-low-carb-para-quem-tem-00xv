@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções para Quem Tem Pressa"
 description: "Manual Descomplicado de Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-problemas.jpg"
+heroImage: "https://images.pexels.com/photos/28406391/pexels-photo-28406391.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentação rápida"

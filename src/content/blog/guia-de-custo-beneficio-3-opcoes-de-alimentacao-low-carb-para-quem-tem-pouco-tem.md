@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 3 Opções de Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 3 Opções de Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções Que Valem Cada Centavo"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-custo-beneficio-3-opcoes-de-alimentacao-low-carb-para-quem-tem-pouco-tem.jpg"
+heroImage: "https://images.pexels.com/photos/5714335/pexels-photo-5714335.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "opções econômicas para quem tem pouco tempo"

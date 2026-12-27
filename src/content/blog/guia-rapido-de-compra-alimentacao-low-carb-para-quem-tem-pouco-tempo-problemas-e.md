@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções Bom e Barato Existe?"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-alimentacao-low-carb-para-quem-tem-pouco-tempo-problemas-e.jpg"
+heroImage: "https://images.pexels.com/photos/7708644/pexels-photo-7708644.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "alimentos saudáveis"

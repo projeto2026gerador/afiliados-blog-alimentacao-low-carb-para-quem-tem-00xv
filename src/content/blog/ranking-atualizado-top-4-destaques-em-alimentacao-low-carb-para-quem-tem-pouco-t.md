@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 4 Destaques em Alimentação Low Carb para Quem Tem Pouco Tempo problemas e soluções"
 description: "Descubra os quatro melhores produtos low carb para quem tem pouco tempo e precisa de soluções rápidas. Leia nosso guia completo e escolha a melhor opção."
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-4-destaques-em-alimentacao-low-carb-para-quem-tem-pouco-t.jpg"
+heroImage: "https://images.pexels.com/photos/8670454/pexels-photo-8670454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentos práticos para quem tem pouco tempo"

@@ -2,7 +2,7 @@
 title: "Tendências de Alimentação Low Carb para Quem Tem Pouco Tempo manutenção em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Alimentação Low Carb para Quem Tem Pouco Tempo manutenção em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-27"
-heroImage: "/images/tendencias-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-manutencao-em-2026-.jpg"
+heroImage: "https://images.pexels.com/photos/11132768/pexels-photo-11132768.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "keto diet"

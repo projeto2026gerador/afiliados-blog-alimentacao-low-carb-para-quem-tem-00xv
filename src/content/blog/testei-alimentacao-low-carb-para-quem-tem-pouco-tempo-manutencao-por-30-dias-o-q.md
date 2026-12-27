@@ -2,7 +2,7 @@
 title: "Testei Alimentação Low Carb para Quem Tem Pouco Tempo manutenção por 30 Dias: O Que Realmente Importa"
 description: "Testei Alimentação Low Carb para Quem Tem Pouco Tempo manutenção por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-alimentacao-low-carb-para-quem-tem-pouco-tempo-manutencao-por-30-dias-o-q.jpg"
+heroImage: "https://images.pexels.com/photos/5860604/pexels-photo-5860604.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentacao_low_carb"
   - "dieta_para_pouco_tempo"

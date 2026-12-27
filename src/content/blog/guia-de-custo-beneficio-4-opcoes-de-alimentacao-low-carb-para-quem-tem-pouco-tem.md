@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 4 Opções de Alimentação Low Carb para Quem Tem Pouco Tempo manutenção Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 4 Opções de Alimentação Low Carb para Quem Tem Pouco Tempo manutenção Que Valem Cada Centavo"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-custo-beneficio-4-opcoes-de-alimentacao-low-carb-para-quem-tem-pouco-tem.jpg"
+heroImage: "https://images.pexels.com/photos/15923905/pexels-photo-15923905.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low-carb"
   - "opções-praticas-low-carb"

@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Alimentação Low Carb para Quem Tem Pouco Tempo manutenção Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Alimentação Low Carb para Quem Tem Pouco Tempo manutenção Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-alimentacao-low-carb-para-quem-tem-pouco-tempo-manutencao-.jpg"
+heroImage: "https://images.pexels.com/photos/2383008/pexels-photo-2383008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação low carb"
   - "dieta low carb"

@@ -2,7 +2,7 @@
 title: "Prós e Contras de Alimentação Low Carb para Quem Tem Pouco Tempo manutenção: A Verdade Sem Enrolação"
 description: "Prós e Contras de Alimentação Low Carb para Quem Tem Pouco Tempo manutenção: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-manutencao-a-ve.jpg"
+heroImage: "https://images.pexels.com/photos/13376599/pexels-photo-13376599.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "manutenção peso"

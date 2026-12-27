@@ -2,7 +2,7 @@
 title: "Iniciante em Alimentação Low Carb para Quem Tem Pouco Tempo comparativos? Comece por Este Roteiro Simples"
 description: "Iniciante em Alimentação Low Carb para Quem Tem Pouco Tempo comparativos? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-alimentacao-low-carb-para-quem-tem-pouco-tempo-comparativos-comece-.jpg"
+heroImage: "https://images.pexels.com/photos/2383008/pexels-photo-2383008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Low Carb"
   - "Dieta de Baixo Carboidrato"

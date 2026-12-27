@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Alimentação Low Carb para Quem Tem Pouco Tempo comparativos em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Alimentação Low Carb para Quem Tem Pouco Tempo comparativos em 2026? Análise Sincera"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-a-pena-comprar-alimentacao-low-carb-para-quem-tem-pouco-tempo-comparativos-.jpg"
+heroImage: "https://images.pexels.com/photos/10680710/pexels-photo-10680710.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "alimentação preparada"

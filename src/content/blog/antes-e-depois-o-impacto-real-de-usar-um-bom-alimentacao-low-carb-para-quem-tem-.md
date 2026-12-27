@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Alimentação Low Carb para Quem Tem Pouco Tempo comparativos"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Alimentação Low Carb para Quem Tem Pouco Tempo comparativos"
 pubDate: "2026-12-27"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-alimentacao-low-carb-para-quem-tem-.jpg"
+heroImage: "https://images.pexels.com/photos/15923905/pexels-photo-15923905.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimento-low-carb"
   - "pratica-dieta-saudavel"

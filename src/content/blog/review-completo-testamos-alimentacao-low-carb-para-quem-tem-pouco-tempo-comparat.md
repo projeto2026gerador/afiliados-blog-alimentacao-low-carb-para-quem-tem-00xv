@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Alimentação Low Carb para Quem Tem Pouco Tempo comparativos na Prática — Veja o Veredito"
 description: "Descubra as melhores opções de alimentação low carb para quem tem pouco tempo. Conheça os prós e contras das alternativas disponíveis no mercado."
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-alimentacao-low-carb-para-quem-tem-pouco-tempo-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/2383008/pexels-photo-2383008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "dieta saudável"

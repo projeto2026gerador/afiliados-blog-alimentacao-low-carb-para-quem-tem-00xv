@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Alimentação Low Carb para Quem Tem Pouco Tempo comparativos"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Alimentação Low Carb para Quem Tem Pouco Tempo comparativos"
 pubDate: "2026-12-27"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-alimentacao-low-carb-para-quem-tem-pouco.jpg"
+heroImage: "https://images.pexels.com/photos/1305063/pexels-photo-1305063.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação-low-carb"
   - "keto-diet"

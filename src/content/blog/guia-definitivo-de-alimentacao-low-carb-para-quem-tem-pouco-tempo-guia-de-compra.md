@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-guia-de-compra.jpg"
+heroImage: "https://images.pexels.com/photos/5463859/pexels-photo-5463859.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Dieta Low Carb"
   - "Saúde Alimentar"

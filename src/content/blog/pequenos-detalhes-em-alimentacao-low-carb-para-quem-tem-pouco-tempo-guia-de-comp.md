@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-alimentacao-low-carb-para-quem-tem-pouco-tempo-guia-de-comp.jpg"
+heroImage: "https://images.pexels.com/photos/27500723/pexels-photo-27500723.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação low carb"
   - "produtos low carb"

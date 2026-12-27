@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra Depois de Poucos Meses?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-tanta-gente-troca-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-guia.jpg"
+heroImage: "https://images.pexels.com/photos/30265685/pexels-photo-30265685.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "poucos tempo"

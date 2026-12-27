@@ -2,7 +2,7 @@
 title: "Os 9 Melhores Modelos de Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra com Ótimo Custo-Benefício"
 description: "Os 9 Melhores Modelos de Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-9-melhores-modelos-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-guia-de-.jpg"
+heroImage: "https://images.pexels.com/photos/6544260/pexels-photo-6544260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "produtos dietéticos"

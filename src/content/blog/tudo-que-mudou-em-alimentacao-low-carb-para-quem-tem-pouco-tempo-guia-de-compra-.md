@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Alimentação Low Carb para Quem Tem Pouco Tempo guia de compra Nos Últimos Meses [2026]"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-que-mudou-em-alimentacao-low-carb-para-quem-tem-pouco-tempo-guia-de-compra-.jpg"
+heroImage: "https://images.pexels.com/photos/33376827/pexels-photo-33376827.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "alimentos para dieta"

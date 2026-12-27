@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas Comum de um Profissional"
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-alimentacao-low-carb-para-quem-tem-pouco-t.jpg"
+heroImage: "https://images.pexels.com/photos/14810483/pexels-photo-14810483.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "avaliacao"
   - "tecnica"

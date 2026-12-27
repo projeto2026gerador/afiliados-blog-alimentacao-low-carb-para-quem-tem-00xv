@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas"
 description: "Descubra se a dieta low carb é realmente eficaz ou apenas marketing com nossas análises detalhadas e dicas para economizar tempo."
 pubDate: "2026-12-27"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-alimentacao-low-carb-para-quem-tem-pouco.jpg"
+heroImage: "https://images.pexels.com/photos/36616789/pexels-photo-36616789.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentos low carb"

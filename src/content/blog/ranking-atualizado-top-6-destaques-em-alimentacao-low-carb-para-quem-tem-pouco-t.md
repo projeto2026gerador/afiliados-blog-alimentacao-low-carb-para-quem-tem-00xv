@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 6 Destaques em Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas"
 description: "Ranking Atualizado: Top 6 Destaques em Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-6-destaques-em-alimentacao-low-carb-para-quem-tem-pouco-t.jpg"
+heroImage: "https://images.pexels.com/photos/10680710/pexels-photo-10680710.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta-low-carb"
   - "produtos-low-carb"

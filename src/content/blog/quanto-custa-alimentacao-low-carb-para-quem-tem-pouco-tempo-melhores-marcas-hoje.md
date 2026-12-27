@@ -2,7 +2,7 @@
 title: "Quanto Custa Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-alimentacao-low-carb-para-quem-tem-pouco-tempo-melhores-marcas-hoje.jpg"
+heroImage: "https://images.pexels.com/photos/32383597/pexels-photo-32383597.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "alimentos baratos"

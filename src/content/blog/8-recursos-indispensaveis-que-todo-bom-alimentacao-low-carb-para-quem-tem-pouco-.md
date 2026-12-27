@@ -2,7 +2,7 @@
 title: "8 Recursos Indispensáveis que Todo Bom Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas Precisa Ter"
 description: "8 Recursos Indispensáveis que Todo Bom Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas Precisa Ter"
 pubDate: "2026-12-27"
-heroImage: "/images/8-recursos-indispensaveis-que-todo-bom-alimentacao-low-carb-para-quem-tem-pouco-.jpg"
+heroImage: "https://images.pexels.com/photos/8078535/pexels-photo-8078535.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta-low-carb"
   - "alimentação-saudável"

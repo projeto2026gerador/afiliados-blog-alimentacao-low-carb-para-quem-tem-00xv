@@ -2,7 +2,7 @@
 title: "Os 5 Melhores Modelos de Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas com Ótimo Custo-Benefício"
 description: "Os 5 Melhores Modelos de Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-5-melhores-modelos-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-melhores.jpg"
+heroImage: "https://images.pexels.com/photos/13559250/pexels-photo-13559250.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "melhores"
   - "modelos"

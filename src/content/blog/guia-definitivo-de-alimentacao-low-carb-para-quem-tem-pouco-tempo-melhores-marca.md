@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-melhores-marca.jpg"
+heroImage: "https://images.pexels.com/photos/4526321/pexels-photo-4526321.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Dieta Low Carb"
   - "Produtos Alimentares Baixos em Carboidratos"

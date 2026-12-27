@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas: 7 Erros Que Quase Todo Mundo Comete"
 description: "Descubra os melhores produtos low carb para pessoas com pouco tempo. Evite erros e compre o melhor produto hoje."
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-alimentacao-low-carb-para-quem-tem-pouco-tempo-melhores.jpg"
+heroImage: "https://images.pexels.com/photos/4574404/pexels-photo-4574404.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "produtos alimentação low carb"

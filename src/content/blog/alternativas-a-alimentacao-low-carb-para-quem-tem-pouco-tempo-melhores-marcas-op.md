@@ -2,7 +2,7 @@
 title: "Alternativas a Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Alimentação Low Carb para Quem Tem Pouco Tempo melhores marcas: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-alimentacao-low-carb-para-quem-tem-pouco-tempo-melhores-marcas-op.jpg"
+heroImage: "https://images.pexels.com/photos/13559250/pexels-photo-13559250.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação saudável"
   - "dieta low carb"

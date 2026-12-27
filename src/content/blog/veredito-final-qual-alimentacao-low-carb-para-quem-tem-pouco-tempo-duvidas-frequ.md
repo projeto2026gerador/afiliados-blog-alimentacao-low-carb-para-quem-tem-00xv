@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-27"
-heroImage: "/images/veredito-final-qual-alimentacao-low-carb-para-quem-tem-pouco-tempo-duvidas-frequ.jpg"
+heroImage: "https://images.pexels.com/photos/27566300/pexels-photo-27566300.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação saudável"
   - "dieta low carb"

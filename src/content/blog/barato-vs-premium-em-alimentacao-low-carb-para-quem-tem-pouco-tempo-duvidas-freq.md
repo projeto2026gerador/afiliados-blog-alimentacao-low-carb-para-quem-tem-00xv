@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-27"
-heroImage: "/images/barato-vs-premium-em-alimentacao-low-carb-para-quem-tem-pouco-tempo-duvidas-freq.jpg"
+heroImage: "https://images.pexels.com/photos/10815906/pexels-photo-10815906.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentos saudáveis"

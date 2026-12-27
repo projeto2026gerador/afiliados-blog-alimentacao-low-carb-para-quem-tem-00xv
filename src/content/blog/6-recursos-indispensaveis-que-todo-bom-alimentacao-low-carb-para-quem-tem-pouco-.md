@@ -2,7 +2,7 @@
 title: "6 Recursos Indispensáveis que Todo Bom Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes Precisa Ter"
 description: "6 Recursos Indispensáveis que Todo Bom Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes Precisa Ter"
 pubDate: "2026-12-27"
-heroImage: "/images/6-recursos-indispensaveis-que-todo-bom-alimentacao-low-carb-para-quem-tem-pouco-.jpg"
+heroImage: "https://images.pexels.com/photos/27500723/pexels-photo-27500723.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "dieta saudável"

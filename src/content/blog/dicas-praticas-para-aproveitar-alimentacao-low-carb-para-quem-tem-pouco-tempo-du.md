@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes por Muito Mais Tempo"
 description: "Descubra como aproveitar ao máximo uma dieta low carb mesmo com pouco tempo. Dicas práticas e orientações para um estilo de vida saudável sem complicações."
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-praticas-para-aproveitar-alimentacao-low-carb-para-quem-tem-pouco-tempo-du.jpg"
+heroImage: "https://images.pexels.com/photos/2383008/pexels-photo-2383008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "rotina saudável"

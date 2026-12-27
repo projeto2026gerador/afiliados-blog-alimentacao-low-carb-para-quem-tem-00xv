@@ -2,7 +2,7 @@
 title: "Como Escolher Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-alimentacao-low-carb-para-quem-tem-pouco-tempo-duvidas-frequentes-.jpg"
+heroImage: "https://images.pexels.com/photos/13559250/pexels-photo-13559250.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "alimentos pré-prontos"

@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-alimentacao-low-carb-para-quem-tem-pouco-tempo-duvidas-fre.jpg"
+heroImage: "https://images.pexels.com/photos/27622849/pexels-photo-27622849.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação saudável"
   - "dieta low carb"

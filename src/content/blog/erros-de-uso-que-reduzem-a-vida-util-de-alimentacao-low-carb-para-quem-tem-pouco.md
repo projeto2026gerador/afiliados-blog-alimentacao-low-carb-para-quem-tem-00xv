@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes"
 description: "Descubra os principais erros que reduzem drasticamente a vida útil de alimentos low carb e mantenha sua dieta saudável por mais tempo."
 pubDate: "2026-12-27"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-alimentacao-low-carb-para-quem-tem-pouco.jpg"
+heroImage: "https://images.pexels.com/photos/1305063/pexels-photo-1305063.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Low Carb"
   - "Dieta Saudável"

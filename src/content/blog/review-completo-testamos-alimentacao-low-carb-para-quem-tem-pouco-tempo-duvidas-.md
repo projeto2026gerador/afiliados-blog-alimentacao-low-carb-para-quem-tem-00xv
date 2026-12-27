@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Alimentação Low Carb para Quem Tem Pouco Tempo dúvidas frequentes na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-alimentacao-low-carb-para-quem-tem-pouco-tempo-duvidas-.jpg"
+heroImage: "https://images.pexels.com/photos/5428830/pexels-photo-5428830.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Dieta Low Carb"
   - "Alimentação Saudável"

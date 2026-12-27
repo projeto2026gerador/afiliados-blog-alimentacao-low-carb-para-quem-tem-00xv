@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 9 Destaques em Alimentação Low Carb para Quem Tem Pouco Tempo"
 description: "Ranking Atualizado: Top 9 Destaques em Alimentação Low Carb para Quem Tem Pouco Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-9-destaques-em-alimentacao-low-carb-para-quem-tem-pouco-t.jpg"
+heroImage: "https://images.pexels.com/photos/5463882/pexels-photo-5463882.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação saudável"
   - "dieta low carb"

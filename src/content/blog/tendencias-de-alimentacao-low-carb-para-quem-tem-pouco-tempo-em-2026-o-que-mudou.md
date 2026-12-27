@@ -2,7 +2,7 @@
 title: "Tendências de Alimentação Low Carb para Quem Tem Pouco Tempo em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Alimentação Low Carb para Quem Tem Pouco Tempo em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-27"
-heroImage: "/images/tendencias-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-em-2026-o-que-mudou.jpg"
+heroImage: "https://images.pexels.com/photos/10680710/pexels-photo-10680710.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação_low_carb"
   - "perda_de_peso"

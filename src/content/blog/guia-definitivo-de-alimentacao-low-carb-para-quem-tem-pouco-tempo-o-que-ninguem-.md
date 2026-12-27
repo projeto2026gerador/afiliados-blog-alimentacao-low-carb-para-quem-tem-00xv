@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Alimentação Low Carb para Quem Tem Pouco Tempo: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Alimentação Low Carb para Quem Tem Pouco Tempo: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-o-que-ninguem-.jpg"
+heroImage: "https://images.pexels.com/photos/18476165/pexels-photo-18476165.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação saudável"
   - "regime alimentar baixo em carboidratos"

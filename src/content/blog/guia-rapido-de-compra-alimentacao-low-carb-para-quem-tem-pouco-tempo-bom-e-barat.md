@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Alimentação Low Carb para Quem Tem Pouco Tempo Bom e Barato Existe?"
 description: "Descubra as melhores opções low carb para quem tem pouco tempo e orçamento limitado. Neste guia completo, você encontrará dicas valiosas sobre como escolher alimentos saudáveis e práticos sem comprometer sua dieta."
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-alimentacao-low-carb-para-quem-tem-pouco-tempo-bom-e-barat.jpg"
+heroImage: "https://images.pexels.com/photos/5860604/pexels-photo-5860604.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Dieta Low Carb"
   - "Alimentos Saudáveis"

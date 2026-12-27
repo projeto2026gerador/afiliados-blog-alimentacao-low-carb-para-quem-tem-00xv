@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Alimentação Low Carb para Quem Tem Pouco Tempo? Descubra se Serve para Você"
 description: "Para Quem É Indicado Alimentação Low Carb para Quem Tem Pouco Tempo? Descubra se Serve para Você"
 pubDate: "2026-12-27"
-heroImage: "/images/para-quem-e-indicado-alimentacao-low-carb-para-quem-tem-pouco-tempo-descubra-se-.jpg"
+heroImage: "https://images.pexels.com/photos/15923905/pexels-photo-15923905.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta low carb"
   - "pouco tempo"

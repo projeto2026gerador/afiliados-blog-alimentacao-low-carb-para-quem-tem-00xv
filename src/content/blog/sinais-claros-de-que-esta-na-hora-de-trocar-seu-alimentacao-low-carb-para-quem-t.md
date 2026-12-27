@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Alimentação Low Carb para Quem Tem Pouco Tempo"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Alimentação Low Carb para Quem Tem Pouco Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-alimentacao-low-carb-para-quem-t.jpg"
+heroImage: "https://images.pexels.com/photos/30265685/pexels-photo-30265685.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "dieta balanceada"

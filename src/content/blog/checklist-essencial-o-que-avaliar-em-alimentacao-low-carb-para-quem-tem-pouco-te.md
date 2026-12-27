@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Alimentação Low Carb para Quem Tem Pouco Tempo Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Alimentação Low Carb para Quem Tem Pouco Tempo Antes de Fechar Pedido"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-alimentacao-low-carb-para-quem-tem-pouco-te.jpg"
+heroImage: "https://images.pexels.com/photos/416322/pexels-photo-416322.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dieta-low-carb"
   - "saudabilidade-alimentar"

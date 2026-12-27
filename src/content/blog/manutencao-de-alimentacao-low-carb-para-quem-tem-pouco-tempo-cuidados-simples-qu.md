@@ -2,7 +2,7 @@
 title: "Manutenção de Alimentação Low Carb para Quem Tem Pouco Tempo: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Alimentação Low Carb para Quem Tem Pouco Tempo: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-cuidados-simples-qu.jpg"
+heroImage: "https://images.pexels.com/photos/17597407/pexels-photo-17597407.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação saudável"
   - "low carb"

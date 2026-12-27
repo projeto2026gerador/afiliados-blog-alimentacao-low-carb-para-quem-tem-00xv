@@ -2,7 +2,7 @@
 title: "Qual Marca de Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-erros-comuns-tem-me.jpg"
+heroImage: "https://images.pexels.com/photos/37412513/pexels-photo-37412513.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação low carb"
   - "marcas brasileiras"

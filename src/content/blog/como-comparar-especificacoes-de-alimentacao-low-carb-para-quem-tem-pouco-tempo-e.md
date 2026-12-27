@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns Sem Confusão"
 description: "Como Comparar Especificações de Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns Sem Confusão"
 pubDate: "2026-12-27"
-heroImage: "/images/como-comparar-especificacoes-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-e.jpg"
+heroImage: "https://images.pexels.com/photos/6551404/pexels-photo-6551404.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "low carb"
   - "dieta saudável"

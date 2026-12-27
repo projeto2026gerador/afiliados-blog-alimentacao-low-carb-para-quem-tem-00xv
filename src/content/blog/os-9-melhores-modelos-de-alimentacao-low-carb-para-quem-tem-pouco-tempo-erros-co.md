@@ -2,7 +2,7 @@
 title: "Os 9 Melhores Modelos de Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns com Ótimo Custo-Benefício"
 description: "Os 9 Melhores Modelos de Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-9-melhores-modelos-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-erros-co.jpg"
+heroImage: "https://images.pexels.com/photos/11121826/pexels-photo-11121826.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação-low-carb"
   - "alimentos-práticos"

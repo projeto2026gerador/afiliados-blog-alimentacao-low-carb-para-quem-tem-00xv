@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-27"
-heroImage: "/images/como-economizar-na-compra-de-alimentacao-low-carb-para-quem-tem-pouco-tempo-erro.jpg"
+heroImage: "https://images.pexels.com/photos/8805167/pexels-photo-8805167.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação low carb"
   - "comprar alimentos economicamente"

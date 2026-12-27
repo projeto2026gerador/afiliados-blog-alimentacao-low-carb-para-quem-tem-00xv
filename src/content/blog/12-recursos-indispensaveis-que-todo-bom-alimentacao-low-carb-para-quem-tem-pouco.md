@@ -2,7 +2,7 @@
 title: "12 Recursos Indispensáveis que Todo Bom Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns Precisa Ter"
 description: "12 Recursos Indispensáveis que Todo Bom Alimentação Low Carb para Quem Tem Pouco Tempo erros comuns Precisa Ter"
 pubDate: "2026-12-27"
-heroImage: "/images/12-recursos-indispensaveis-que-todo-bom-alimentacao-low-carb-para-quem-tem-pouco.jpg"
+heroImage: "https://images.pexels.com/photos/8844387/pexels-photo-8844387.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alimentação low carb"
   - "planejamento alimentar"
